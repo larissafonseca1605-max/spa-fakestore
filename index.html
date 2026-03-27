@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake Store SPA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header id="header-container"></header>
+        <main id="main-content">
+            <div id="loading" class="hidden">Carregando...</div>
+            <div id="filters" class="hidden">
+                <input type="text" id="search-input" placeholder="Buscar produtos...">
+                <select id="category-filter">
+                    <option value="all">Todas as categorias</option>
+                </select>
+            </div>
+            <div id="products-container"></div>
+        </main>
+    </div>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
